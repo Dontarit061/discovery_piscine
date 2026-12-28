@@ -37,6 +37,6 @@ document.getElementById("calculator").addEventListener("submit", (e) => {
     console.log(result);
 });
 
-// setInterval(() => {
-//     alert("Please, use me...");
-// }, 30000);
+setInterval(() => {
+    alert("Please, use me...");
+}, 30000);
