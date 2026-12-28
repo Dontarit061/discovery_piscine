@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics</title>
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+            background-color: pink;
+        }
+
+        .container {
+            display: flex;
+            height: 94vh;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .title {
+            font-size: 460px;
+            color: white;
+        }
+
+        .img-con {
+            display: flex;
+            flex-direction: column;
+            width: auto;
+            height: 400px;
+
+            img {
+                height: 90%;
+                background: linear-gradient(#744945, #b59062, #151413);
+            }
+
+            p {
+                text-align: center;
+                font-size: 24px;
+                margin: 0;
+                padding: 10px;
+                background-color: #151413;
+                color: silver;
+            }
+        }
+
+        .footer {
+            bottom: 0;
+            width: 100%;
+            height: 6vh;
+            border-top: 2px solid #333333;
+            background-color: white;
+            p {
+                margin: 20px;
+                font-family: monospace;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <a href="https://www.youtube.com/watch?v=CvIycOsxBM8">
+            <div class="img-con">
+                <img src="https://cdn.prydwen.gg/images/silver-palace/characters/ashley_card.webp">
+                <p>ภรรยาที่แสนดี</p>
+            </div>
+        </a>
+        <h1 class="title">S</h1>
+        <a href="https://www.youtube.com/watch?v=w66RUZvAPgM">
+            <div class="img-con">
+                <img src="https://cdn.prydwen.gg/images/silver-palace/characters/red-rose_card.webp">
+                <p>ชู้ที่มีลีลาเร้าใจ</p>
+            </div>
+        </a>
+    </div>
+    <div class="footer">
+        <p>© S 2026</p>
+    </div>
+</body>
+
+</html>
